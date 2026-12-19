@@ -11,10 +11,10 @@ with open(settings.threshold_path) as f:
     THRESHOLD = float(f.read().strip())
 
 # Paleta de cores
-COR_NORMAL    = "#2196F3"
+COR_NORMAL    = "#1565C0"   # azul escuro — só aparece em scores altos
+COR_SCAN      = "#26C6DA"   # ciano mais claro
 COR_ICMP      = "#9C27B0"
 COR_SYN       = "#E91E63"
-COR_SCAN      = "#00BCD4"
 COR_THRESHOLD = "#FF9800"
 
 

@@ -24,16 +24,15 @@ FEATURE_COLUMNS: Tuple[str, ...] = (
 class Settings:
     # Captura
     # Interface host-only para testes
-    # interface: str = "\\Device\\NPF_{D62F6733-6477-44B8-8154-2317C032EE56}"
-    interface: str = "wlo1"
+    interface: str = "vboxnet0"
     window_time: int = 3
     capture_duration: int = 420
     capture_filter: str = ""
-    num_runs: int = 30
+    num_runs: int = 10
     capture_filename: str = "packets.csv"
 
     # Modelo
-    threshold_percentile: float = 99.0
+    threshold_percentile: float = 97.5
 
     # Artefatos
     vector_csv: Path = Path("artifacts/vector.csv")
@@ -50,6 +49,6 @@ class Settings:
 
     # Dataset
     dataset_dir: Path = Path("dataset/MachineLearningCVE")
-    use_dataset: bool = False
+    use_dataset: bool = True
 
 settings = Settings()
