@@ -248,4 +248,5 @@ Benign test traffic was periodic ICMP echo (ping) between the host and the VM: a
 ## Paper
 
 **CyberEye: Sistema de Detecção de Intrusão em Redes com Integração de Inteligência Artificial** (in Portuguese, with an English abstract)
+
 Ígor Moreno Boenavides, Jardel Batista Gonçalves, Matheus Lorenzato Braga. Instituto Federal Catarinense, Campus Sombrio, 2026.
